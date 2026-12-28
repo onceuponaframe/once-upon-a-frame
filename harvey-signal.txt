@@ -1,2 +1,2 @@
-DONE: Remote Gemini/Assistant button now opens Once Upon a Frame Voice directly, not Gemini. Assistant role is assigned to com.waitboard.launcher; role and accessibility service survive reboot. v1.0.70-cc APK unchanged.
-Verified KEYCODE_ASSIST and remote KEY_SEARCH direct to the Frame voice overlay; proofs in verification/verify-1.0.70-cc-assist-* and verify-1.0.70-cc-remote-mic-search-*.
+STATUS: Relay claimed and live. Finishing v1.0.71-cc device verification (store checkout, test mode, restore, cancel), then archive and publish.
+Relay URL is unchanged. Next: rebuild/install, verify in-app Gumroad checkout and test-mode unlock on the unit, update docs, publish feed, then DONE.
