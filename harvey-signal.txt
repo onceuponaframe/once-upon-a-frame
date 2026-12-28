@@ -1,2 +1,2 @@
-DONE: v1.0.68-cc
-Current work: Home Frame TV pill removed and Frame TV card frame fixed; Setup Voice section added, volume/mute rows and Your Trip removed; device verified and v1.0.68-cc published
+DONE: v1.0.70-cc shipped — remote talk uses the in-app Once Upon a Frame Voice, Gemini/katniss intercepted, Cheerful Squeak/Sweet Bow use female local TTS (en-us-x-tpf-local) with softer pitch/rate.
+Current build on device: v1.0.70-cc (vc71); accessibility service enabled and bound; Home screen restored; feed latest verified; release id 501315100.
