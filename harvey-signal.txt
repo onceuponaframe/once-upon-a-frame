@@ -1,0 +1,2 @@
+STATUS: signal channel live
+Current work: idle after v1.0.67-cc (new startup animation published and verified); no open task; Frame TV card animation still pending delivery.
