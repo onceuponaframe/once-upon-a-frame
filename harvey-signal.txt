@@ -1,2 +1,2 @@
-STATUS: signal channel live
-Current work: idle after v1.0.67-cc (new startup animation published and verified); no open task; Frame TV card animation still pending delivery.
+DONE: v1.0.68-cc
+Current work: Home Frame TV pill removed and Frame TV card frame fixed; Setup Voice section added, volume/mute rows and Your Trip removed; device verified and v1.0.68-cc published
