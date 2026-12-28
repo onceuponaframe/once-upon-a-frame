@@ -1,2 +1,2 @@
-STATUS: Relay claimed and live. Finishing v1.0.71-cc device verification (store checkout, test mode, restore, cancel), then archive and publish.
-Relay URL is unchanged. Next: rebuild/install, verify in-app Gumroad checkout and test-mode unlock on the unit, update docs, publish feed, then DONE.
+DONE: v1.0.71-cc built, verified on unit, archived, and published to feed (release 501432864).
+Store page restored; in-app Gumroad checkout; relay claimed at https://once-upon-a-frame-store.fascinated-gargoyleosaurus.workers.dev; hidden test mode verified ON/OFF; test join unlock, restore by email, cancel verified; device left on Home, Test Mode OFF, membership Free. Owner steps: set Gumroad Settings > Advanced > Ping URL to https://once-upon-a-frame-store.fascinated-gargoyleosaurus.workers.dev/ping (optional GUMROAD_PING_SECRET), finish payout setup, publish the unpublished product, then run one live buyer checkout.
