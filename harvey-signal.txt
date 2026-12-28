@@ -1,2 +1,2 @@
-DONE: v1.0.70-cc shipped — remote talk uses the in-app Once Upon a Frame Voice, Gemini/katniss intercepted, Cheerful Squeak/Sweet Bow use female local TTS (en-us-x-tpf-local) with softer pitch/rate.
-Current build on device: v1.0.70-cc (vc71); accessibility service enabled and bound; Home screen restored; feed latest verified; release id 501315100.
+DONE: Remote Gemini/Assistant button now opens Once Upon a Frame Voice directly, not Gemini. Assistant role is assigned to com.waitboard.launcher; role and accessibility service survive reboot. v1.0.70-cc APK unchanged.
+Verified KEYCODE_ASSIST and remote KEY_SEARCH direct to the Frame voice overlay; proofs in verification/verify-1.0.70-cc-assist-* and verify-1.0.70-cc-remote-mic-search-*.
