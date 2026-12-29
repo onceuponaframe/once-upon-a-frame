@@ -1,2 +1,2 @@
-DONE: v1.0.78-cc
-Current work: Countdown picker selected-day tiny labels now ARR / LAST (was IN / OUT); Calendar picker keeps IN / OUT. Verified on unit, published release id 501756867.
+DONE: v1.0.79-cc shipped — date picker painted background + Calendar vertical scroll (release 501777768)
+APK SHA-256 dbf248ceb640aa41d9bfe0d3808ecf5d252e57b9e9ec9be0e6ab43a233ca9998; archive releases/1.0.79-cc/; device on Home, no trip dates.
