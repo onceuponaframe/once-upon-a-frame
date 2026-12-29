@@ -1,2 +1,2 @@
-DONE: v1.0.89-cc
-Current work: Built, installed, verified and published v1.0.89-cc (vc90). Added Frame Plus 'Seasonal Mix' background scene (Setup > Display > Background Scene): auto-picks holiday pack scenes in Dec/Jan, EPCOT at Night in summer, Sunset Boulevard in fall, Castle Dawn/Fireworks by day/evening; members only. Verified on TV in December: Seasonal Mix selected and Home plays holiday_magic/store-holiday-mainstreet.mp4; restored Castle at Dawn. Brainstorm follow-ups not built: monthly pack content, wait-time alerts; Voice Q&A already exists free.
+DONE: v1.0.91-cc
+Boot video now plays only its own audio; park music starts after boot when Home appears. Tailscale login QR no longer appears at boot (package disabled-user, re-enable pm enable com.tailscale.ipn). Published + archived.
