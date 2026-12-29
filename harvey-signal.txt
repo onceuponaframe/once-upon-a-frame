@@ -1,2 +1,2 @@
-DONE: v1.0.84-cc
-Current work: v1.0.84-cc (vc85) shipped after full app/settings review: Setup Wi-Fi section fixed (one row, true Connected status), Frame Plus section de-duplicated (one store row + Restore opens restore dialog), RECORD_AUDIO granted on device for voice overlay. Release id 501923265; archive releases/1.0.84-cc/; note verification/verify-1.0.84-cc-VERIFICATION.md.
+DONE: v1.0.87-cc
+Current work: Fixed Frame Plus Library downloads (dead placeholder pack host -> packs published as GitHub release assets, pre-release tag packs-v1; stale saved pack_base_url replaced at startup). Verified on TV: all three packs download, install and verify; rows become Apply Park Nights / Apply Holiday Magic / Apply Original Music.
