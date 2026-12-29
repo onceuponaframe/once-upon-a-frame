@@ -1,2 +1,2 @@
-DONE: v1.0.87-cc packs tested
-Current work: Tested downloaded Frame Plus packs on the TV: Apply Park Nights (Castle at Dusk video from pack), Apply Holiday Magic (Holiday Main Street + Winter Castle Glow videos from pack), Apply Original Music (Starlight Promenade track from pack, persisted after cold start). Restored background to Castle at Dawn and music to Main Street Radio; packs remain downloaded.
+DONE: v1.0.88-cc
+Current work: Setup fixes re-verified on unit; v1.0.88-cc published to feed and archived.
