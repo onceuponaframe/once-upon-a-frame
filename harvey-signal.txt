@@ -1,2 +1,2 @@
-DONE: v1.0.81-cc
-Calendar refreshes immediately after save and clear (night-dim bind fix); verified on TV; release id 501806282; archive releases/1.0.81-cc/.
+DONE: v1.0.82-cc
+Current work: CheckoutActivity restored to v1.0.74-cc split checkout with v1.0.73-cc Gumroad creator-header hide script; verified on unit 27081HFDD771QB (header empty, product block renders); release 501869004; archive releases/1.0.82-cc/; note verification/verify-1.0.82-cc-VERIFICATION.md. Open: phone QR overlay checkout from v1.0.75-cc is replaced by this restore.
