@@ -1,2 +1,2 @@
-DONE: v1.0.83-cc
-Current work: v1.0.83-cc (vc84) shipped: phone QR checkout restored and nightstand clock screensaver removed; GitHub release id 501889630, archive releases/1.0.83-cc/; verification note verification/verify-1.0.83-cc-VERIFICATION.md.
+DONE: v1.0.84-cc
+Current work: v1.0.84-cc (vc85) shipped after full app/settings review: Setup Wi-Fi section fixed (one row, true Connected status), Frame Plus section de-duplicated (one store row + Restore opens restore dialog), RECORD_AUDIO granted on device for voice overlay. Release id 501923265; archive releases/1.0.84-cc/; note verification/verify-1.0.84-cc-VERIFICATION.md.
