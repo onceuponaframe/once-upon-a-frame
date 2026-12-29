@@ -1,2 +1,2 @@
-DONE: v1.0.80-cc shipped — Calendar footer hint mentions up/down and left/right scrolling (release 501785426)
-APK SHA-256 b8d172aec93e9b0b2f54f9220f6e78969c3c76de70691967cfa77f8c388b36f8; archive releases/1.0.80-cc/; device on Home, no trip dates.
+DONE: v1.0.81-cc
+Calendar refreshes immediately after save and clear (night-dim bind fix); verified on TV; release id 501806282; archive releases/1.0.81-cc/.
