@@ -1,2 +1,2 @@
-DONE: v1.0.76-cc
-Current work: Countdown updated (Arrival milestone instead of Flights, arrival-focused simplified date picker, Save returns to Countdown); verified on unit and published to GitHub feed, release id 501715100.
+DONE: v1.0.77-cc
+Current work: Countdown arrival-only follow-up — default trip length checked (4 nights / 5 days), Countdown saves now create plain Open Day background placeholders (no park rotation or Check-In/Check-Out/Park Day events); Calendar path unchanged. Verified on unit, published release id 501751034.
