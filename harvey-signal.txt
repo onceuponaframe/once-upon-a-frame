@@ -1,2 +1,2 @@
-DONE: v1.0.77-cc
-Current work: Countdown arrival-only follow-up — default trip length checked (4 nights / 5 days), Countdown saves now create plain Open Day background placeholders (no park rotation or Check-In/Check-Out/Park Day events); Calendar path unchanged. Verified on unit, published release id 501751034.
+DONE: v1.0.78-cc
+Current work: Countdown picker selected-day tiny labels now ARR / LAST (was IN / OUT); Calendar picker keeps IN / OUT. Verified on unit, published release id 501756867.
